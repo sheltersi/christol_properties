@@ -29,6 +29,8 @@ defineProps({
 </script>
 
 <style scoped>
+@reference "../../../../css/app.css";
+
 .sidebar-link {
     @apply block px-4 py-2 rounded text-gray-700 hover:bg-gray-100 transition;
 }

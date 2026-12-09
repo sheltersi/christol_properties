@@ -224,6 +224,8 @@ function submit() {
 </script>
 
 <style scoped>
+@reference "../../../../css/app.css"; 
+
 .input {
     @apply w-full mt-1 px-3 py-2 border rounded shadow-xs focus:ring-blue-500 focus:border-blue-500;
 }

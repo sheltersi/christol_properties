@@ -99,6 +99,8 @@
   </script>
 
   <style scoped>
+@reference "../../../../css/app.css";
+
   .nav-link {
     @apply text-gray-700 hover:font-bold hover:text-blue-500 px-3 py-2 text-sm font-medium;
   }
